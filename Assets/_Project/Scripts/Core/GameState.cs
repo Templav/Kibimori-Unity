@@ -42,7 +42,7 @@ namespace Kibimori.Core
     {
         public int saveVersion = 1;
         public int day = 1;
-        public float timeOfDayNormalized = 0.35f; // 0..1
+        public float timeOfDayNormalized = 0.35f;
         public int coins = 150;
         public int charterRank = 1;
         public PlayerCustomizationData playerCustom = new PlayerCustomizationData();
